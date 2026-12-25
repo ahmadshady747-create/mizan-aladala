@@ -1,0 +1,12 @@
+# Godot
+.godot/
+
+# Export artifacts
+*.apk
+*.aab
+*.idsig
+export/
+
+# Keystores
+*.keystore
+*.jks
